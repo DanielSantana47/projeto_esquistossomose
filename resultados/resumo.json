@@ -1,0 +1,304 @@
+{
+  "dias": 1825,
+  "inicial": [
+    0.88,
+    0.02,
+    0.1,
+    0.95,
+    0.02,
+    0.03,
+    0.0
+  ],
+  "cenarios": {
+    "Referência": {
+      "rc": 1.8718974330876146,
+      "prevalencia_humana_final_pct": 42.301831656002214,
+      "prevalencia_caramujos_final_pct": 29.548922132182675,
+      "episodios_por_1000": 715.4066415019607,
+      "prevalencia_humana_pico_pct": 42.301831656002214,
+      "dia_pico": 1825,
+      "episodios_evitados_pct": 0.0
+    },
+    "Tratamento": {
+      "rc": 1.151528127892796,
+      "prevalencia_humana_final_pct": 12.348654508465309,
+      "prevalencia_caramujos_final_pct": 10.644538523141243,
+      "episodios_por_1000": 460.69114529810616,
+      "prevalencia_humana_pico_pct": 12.348654508465309,
+      "dia_pico": 1825,
+      "episodios_evitados_pct": 35.604295714824794
+    },
+    "Água e saneamento": {
+      "rc": 1.119231879460195,
+      "prevalencia_humana_final_pct": 12.208056244740773,
+      "prevalencia_caramujos_final_pct": 6.490582692917174,
+      "episodios_por_1000": 192.90823848240532,
+      "prevalencia_humana_pico_pct": 12.208056244740773,
+      "dia_pico": 1825,
+      "episodios_evitados_pct": 73.03516248082293
+    },
+    "Combinado": {
+      "rc": 0.6885136803178734,
+      "prevalencia_humana_final_pct": 1.5488664995368262,
+      "prevalencia_caramujos_final_pct": 0.9786957043848333,
+      "episodios_por_1000": 96.58732595388442,
+      "prevalencia_humana_pico_pct": 12.000000000000002,
+      "dia_pico": 0,
+      "episodios_evitados_pct": 86.4989615205271
+    }
+  },
+  "sensibilidade": [
+    {
+      "fator": 0.8,
+      "cenario": "Referência",
+      "rc": 1.4975179464700918,
+      "prevalencia_final_pct": 25.15633008069278,
+      "episodios_por_1000": 415.0625918413788
+    },
+    {
+      "fator": 0.8,
+      "cenario": "Tratamento",
+      "rc": 0.9212225023142369,
+      "prevalencia_final_pct": 4.720877947026994,
+      "episodios_por_1000": 220.00564706078066
+    },
+    {
+      "fator": 0.8,
+      "cenario": "Água e saneamento",
+      "rc": 0.8953855035681559,
+      "prevalencia_final_pct": 7.56698256070177,
+      "episodios_por_1000": 109.14387912025603
+    },
+    {
+      "fator": 0.8,
+      "cenario": "Combinado",
+      "rc": 0.5508109442542988,
+      "prevalencia_final_pct": 0.7913218473808621,
+      "episodios_por_1000": 56.04405728779937
+    },
+    {
+      "fator": 0.8500000000000001,
+      "cenario": "Referência",
+      "rc": 1.5911128181244725,
+      "prevalencia_final_pct": 29.292949683414804,
+      "episodios_por_1000": 486.00964685258833
+    },
+    {
+      "fator": 0.8500000000000001,
+      "cenario": "Tratamento",
+      "rc": 0.9787989087088768,
+      "prevalencia_final_pct": 6.128173269676488,
+      "episodios_por_1000": 267.4989871168835
+    },
+    {
+      "fator": 0.8500000000000001,
+      "cenario": "Água e saneamento",
+      "rc": 0.9513470975411656,
+      "prevalencia_final_pct": 8.5231272145064,
+      "episodios_por_1000": 126.82084215496575
+    },
+    {
+      "fator": 0.8500000000000001,
+      "cenario": "Combinado",
+      "rc": 0.5852366282701924,
+      "prevalencia_final_pct": 0.933333901736946,
+      "episodios_por_1000": 64.5113573224609
+    },
+    {
+      "fator": 0.9,
+      "cenario": "Referência",
+      "rc": 1.6847076897788533,
+      "prevalencia_final_pct": 33.60999904970015,
+      "episodios_por_1000": 560.7945463563104
+    },
+    {
+      "fator": 0.9,
+      "cenario": "Tratamento",
+      "rc": 1.0363753151035164,
+      "prevalencia_final_pct": 7.8584096130391075,
+      "episodios_por_1000": 323.1832338578334
+    },
+    {
+      "fator": 0.9,
+      "cenario": "Água e saneamento",
+      "rc": 1.0073086915141756,
+      "prevalencia_final_pct": 9.608604535408144,
+      "episodios_por_1000": 146.57685733533077
+    },
+    {
+      "fator": 0.9,
+      "cenario": "Combinado",
+      "rc": 0.6196623122860861,
+      "prevalencia_final_pct": 1.103392362514899,
+      "episodios_por_1000": 74.00521272291718
+    },
+    {
+      "fator": 0.95,
+      "cenario": "Referência",
+      "rc": 1.7783025614332337,
+      "prevalencia_final_pct": 37.98601112254971,
+      "episodios_por_1000": 637.8085438056095
+    },
+    {
+      "fator": 0.95,
+      "cenario": "Tratamento",
+      "rc": 1.0939517214981562,
+      "prevalencia_final_pct": 9.932187662080242,
+      "episodios_por_1000": 387.5455238599616
+    },
+    {
+      "fator": 0.95,
+      "cenario": "Água e saneamento",
+      "rc": 1.0632702854871852,
+      "prevalencia_final_pct": 10.833845001646484,
+      "episodios_por_1000": 168.56139136377263
+    },
+    {
+      "fator": 0.95,
+      "cenario": "Combinado",
+      "rc": 0.6540879963019797,
+      "prevalencia_final_pct": 1.3066129286443093,
+      "episodios_por_1000": 84.65074206890174
+    },
+    {
+      "fator": 1.0,
+      "cenario": "Referência",
+      "rc": 1.8718974330876146,
+      "prevalencia_final_pct": 42.301831656002214,
+      "episodios_por_1000": 715.4066415019607
+    },
+    {
+      "fator": 1.0,
+      "cenario": "Tratamento",
+      "rc": 1.151528127892796,
+      "prevalencia_final_pct": 12.348654508465309,
+      "episodios_por_1000": 460.69114529810616
+    },
+    {
+      "fator": 1.0,
+      "cenario": "Água e saneamento",
+      "rc": 1.119231879460195,
+      "prevalencia_final_pct": 12.208056244740773,
+      "episodios_por_1000": 192.90823848240532
+    },
+    {
+      "fator": 1.0,
+      "cenario": "Combinado",
+      "rc": 0.6885136803178734,
+      "prevalencia_final_pct": 1.5488664995368262,
+      "episodios_por_1000": 96.58732595388442
+    },
+    {
+      "fator": 1.05,
+      "cenario": "Referência",
+      "rc": 1.9654923047419957,
+      "prevalencia_final_pct": 46.453986519105875,
+      "episodios_por_1000": 792.0782581962577
+    },
+    {
+      "fator": 1.05,
+      "cenario": "Tratamento",
+      "rc": 1.209104534287436,
+      "prevalencia_final_pct": 15.080751574637846,
+      "episodios_por_1000": 542.253271531688
+    },
+    {
+      "fator": 1.05,
+      "cenario": "Água e saneamento",
+      "rc": 1.1751934734332048,
+      "prevalencia_final_pct": 13.738532830700938,
+      "episodios_por_1000": 219.72672811094358
+    },
+    {
+      "fator": 1.05,
+      "cenario": "Combinado",
+      "rc": 0.7229393643337673,
+      "prevalencia_final_pct": 1.8368167900277927,
+      "episodios_por_1000": 109.96887455963059
+    },
+    {
+      "fator": 1.1,
+      "cenario": "Referência",
+      "rc": 2.059087176396376,
+      "prevalencia_final_pct": 50.36340428710435,
+      "episodios_por_1000": 866.5701663833618
+    },
+    {
+      "fator": 1.1,
+      "cenario": "Tratamento",
+      "rc": 1.2666809406820756,
+      "prevalencia_final_pct": 18.074885738463422,
+      "episodios_por_1000": 631.3680558660852
+    },
+    {
+      "fator": 1.1,
+      "cenario": "Água e saneamento",
+      "rc": 1.2311550674062146,
+      "prevalencia_final_pct": 15.429917185817976,
+      "episodios_por_1000": 249.0922873449314
+    },
+    {
+      "fator": 1.1,
+      "cenario": "Combinado",
+      "rc": 0.7573650483496609,
+      "prevalencia_final_pct": 2.1779298366698576,
+      "episodios_por_1000": 124.9635615998791
+    },
+    {
+      "fator": 1.15,
+      "cenario": "Referência",
+      "rc": 2.1526820480507567,
+      "prevalencia_final_pct": 53.978550481966494,
+      "episodios_por_1000": 937.9465935049094
+    },
+    {
+      "fator": 1.15,
+      "cenario": "Tratamento",
+      "rc": 1.3242573470767154,
+      "prevalencia_final_pct": 21.255986092236306,
+      "episodios_por_1000": 726.7329983404783
+    },
+    {
+      "fator": 1.15,
+      "cenario": "Água e saneamento",
+      "rc": 1.287116661379224,
+      "prevalencia_final_pct": 17.28346956258736,
+      "episodios_por_1000": 281.03703815136635
+    },
+    {
+      "fator": 1.15,
+      "cenario": "Combinado",
+      "rc": 0.7917907323655544,
+      "prevalencia_final_pct": 2.5804427362818716,
+      "episodios_por_1000": 141.75282738924827
+    },
+    {
+      "fator": 1.2,
+      "cenario": "Referência",
+      "rc": 2.2462769197051373,
+      "prevalencia_final_pct": 57.27381566118866,
+      "episodios_por_1000": 1005.5919667347895
+    },
+    {
+      "fator": 1.2,
+      "cenario": "Tratamento",
+      "rc": 1.3818337534713552,
+      "prevalencia_final_pct": 24.537040237909572,
+      "episodios_por_1000": 826.7408384748152
+    },
+    {
+      "fator": 1.2,
+      "cenario": "Água e saneamento",
+      "rc": 1.3430782553522338,
+      "prevalencia_final_pct": 19.296422122320635,
+      "episodios_por_1000": 315.5413145666188
+    },
+    {
+      "fator": 1.2,
+      "cenario": "Combinado",
+      "rc": 0.8262164163814482,
+      "prevalencia_final_pct": 3.053277143822299,
+      "episodios_por_1000": 160.52943165115312
+    }
+  ]
+}

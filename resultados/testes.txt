@@ -1,0 +1,13 @@
+test_conservacao_analitica (test_modelo.TestModelo.test_conservacao_analitica) ... ok
+test_conservacao_e_positividade (test_modelo.TestModelo.test_conservacao_e_positividade) ... ok
+test_convergencia (test_modelo.TestModelo.test_convergencia) ... ok
+test_efeito_controles (test_modelo.TestModelo.test_efeito_controles) ... ok
+test_entradas_invalidas (test_modelo.TestModelo.test_entradas_invalidas) ... ok
+test_equilibrio_livre (test_modelo.TestModelo.test_equilibrio_livre) ... ok
+test_interrupcao_vias_transmissao (test_modelo.TestModelo.test_interrupcao_vias_transmissao) ... ok
+test_rc_matriz (test_modelo.TestModelo.test_rc_matriz) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.133s
+
+OK
