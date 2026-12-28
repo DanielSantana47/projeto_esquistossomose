@@ -236,10 +236,3 @@ As taxas utilizadas são hipóteses de simulação; não foram ajustadas a séri
 
 - [Artigo científico em PDF](artigo/Artigo_Esquistossomose.pdf)
 - [Referências bibliográficas e fundamentação dos parâmetros](fontes/referencias.md)
-- [Registro de utilização de IA e prompts](fontes/prompts_IA.md)
-
-## Autor
-
-**Daniel da Silva Santana Chastel Inacio**  
-Bacharelado em Sistemas de Informação — Universidade Federal Rural de Pernambuco (UFRPE)  
-Período letivo 2026.2
