@@ -7,6 +7,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
+TITULO = "Modelagem Compartimental da Transmissão da Esquistossomose Mansoni e Avaliação de Estratégias de Controle"
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.colors import HexColor, black, white
@@ -72,9 +73,9 @@ def chart(filename, height=None):
 class Doc:
     def __init__(self,path):
         self.c=canvas.Canvas(str(path),pagesize=A4)
-        self.c.setTitle("Modelagem compartimental da esquistossomose mansoni")
+        self.c.setTitle(TITULO)
         self.c.setAuthor("Daniel da Silva Santana Chastel Inacio")
-        self.c.setSubject("Modelagem epidemiológica SEIS-SEI: humanos e caramujos")
+        self.c.setSubject("Modelagem epidemiológica SEIS-SEI de humanos e caramujos")
         self.page=0
     def newpage(self):
         if self.page: self.c.showPage()
@@ -127,7 +128,7 @@ def gerar(repo=None):
     # PÁGINA 1 — Cabeçalho adaptado ao modelo institucional fornecido.
     d.newpage()
     d.institution()
-    d.p("Modelagem compartimental da esquistossomose mansoni: simulação da transmissão humano-caramujo e avaliação de intervenções","title")
+    d.p(TITULO.replace("Transmissão da", "Transmissão<br/>da").replace("Avaliação de", "Avaliação<br/>de"),"title")
     d.p("Daniel da Silva Santana Chastel Inacio<super>1</super>","author")
     d.p("<super>1</super> Departamento de Estatística e Informática, Universidade Federal Rural de Pernambuco (UFRPE) – Recife – PE – Brasil","aff")
     d.p("daniel.chastel@ufrpe.br","aff")
@@ -210,15 +211,6 @@ def gerar(repo=None):
     d.p("Foram executados oito testes automatizados: conservação analítica, conservação e positividade numérica, equilíbrio livre de infecção, cálculo de R<sub>c</sub> pela matriz de próxima geração, interrupção de vias, efeito dos controles, convergência e validação de entradas. Todos passaram; as simulações também foram repetidas com tolerâncias 100 vezes menores, com diferenças absolutas inferiores a 10<super>−6</super> nas trajetórias. Essa verificação confirma consistência computacional, não validade epidemiológica externa.","small")
     code_text = f'<b>Código e artigo:</b> {link(repo)}. <b>Prompts de IA:</b> {link(repo+"/blob/HEAD/fontes/prompts_IA.md","fontes/prompts_IA.md (GitHub)")}. ' if repo else '<b>Código e artigo:</b> repositório GitHub a publicar (URL ainda não informada). <b>Prompts de IA:</b> arquivo <i>fontes/prompts_IA.md</i> da pasta entregue. '
     d.p(code_text+"A pasta inclui séries sintéticas em CSV, resultados, código-fonte e testes. Para reprodução: <i>python simular.py</i> e <i>python -m unittest discover -s tests -v</i>.","small")
-    d.p("7   Declaração de uso de IA e prompts","heading")
-    d.p("O ChatGPT (OpenAI) apoiou a pesquisa bibliográfica, formulação, programação e redação. Os prompts profissionais abaixo são reformulações documentais, não transcrições literais de mensagens separadas; as versões completas estão no arquivo de prompts.","small")
-    for t in [
-        "<b>P1 – Seleção:</b> identifique uma doença tropical negligenciada de transmissão indireta, relevante para Pernambuco; fundamente-a em fontes confiáveis.",
-        "<b>P2 – Modelagem:</b> formule um SEIS–SEI humano-caramujo, declare hipóteses, unidades, equações e derive R<sub>c</sub> pelo método de próxima geração.",
-        "<b>P3 – Código:</b> implemente em Python experimentos reprodutíveis com quatro cenários e exportação de séries e figuras; distinga hipóteses de dados reais.",
-        "<b>P4 – Verificação:</b> teste conservação, positividade, equilíbrio, limiar e convergência; examine sensibilidade de ±20% na transmissão.",
-        "<b>P5 – Artigo:</b> redija e revise o texto científico, inclua limitações, evidências, disponibilidade de código e transparência quanto ao auxílio de IA."
-    ]: d.p(t,"small")
     d.p("Referências","heading")
     refs=[
       "1. World Health Organization. <i>Schistosomiasis</i>. Fact sheet (2026). "+link("https://www.who.int/news-room/fact-sheets/detail/schistosomiasis","who.int – Esquistossomose")+".",
